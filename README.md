@@ -10,7 +10,7 @@ The frontend and backend are maintained in separate repositories to keep the cli
 
 ## Related Repository
 
-**Backend Repository:** [Chat Applications Backend](https://github.com/SupainNandy/Chat_Apllications_Backend)     
+**Backend Repository:** [Chat Applications Backend](https://github.com/SupainNandy/Chat_Apllications_Backend)          
 
 ## Technology Stack
 
